@@ -1,60 +1,34 @@
-<div align="center">
-  <img height="200" src="https://media.giphy.com/media/JqmupuTVZYaQX5s094/giphy.gif?cid=ecf05e47ndzuffpdrgkq5j0sb4wk2y6hbrb0mnhyfyf4994c&ep=v1_gifs_search&rid=giphy.gif&ct=g"  />
-</div>
+# Hey 👋
 
-###
+I'm Ahsan. I study informatics at Institut Teknologi Bandung and build web and mobile apps, mostly in Next.js, TypeScript and Flutter.
 
-<h1 align="left">Hey 👋 What's up?</h1>
+<sub><a href="https://ahsunn.my.id">ahsunn.my.id</a> · <a href="https://www.linkedin.com/in/ahsan-malik-al-farisi-86a735254/">LinkedIn</a> · <a href="https://www.instagram.com/ahsuunn/">Instagram</a> · <a href="https://x.com/malikfarisii">X</a> · <a href="mailto:themalique1910@gmail.com">email</a></sub>
 
-###
+## Now
 
-<p align="left">My name is Ahsan and I'm an Informatics student from Institut Teknologi Bandung</p>
-<p align="left">Focused on Software Engineering especially Web Development and AI Application</p>
+- **Exchange semester** at Chung-Ang University, through the Global FinTech Talent Development Program.
+- **Web infrastructure** for KM ITB.
 
-<h2 align="left">Tech Stacks & Tools</h2>
+## Selected work
 
-###
+- **[TAPAK](https://github.com/ahsuunn/Tapak)**: a pipeline that scores street-vendor locations across Bandung from population data and OpenStreetMap features, and renders them as a suitability map. Built for GEMASTIK.
+- **[HMTL](https://github.com/ahsuunn/hmtl)**: the official site for Himpunan Mahasiswa Teknik Lingkungan, built with Next.js 15, Payload CMS, Neon Postgres and Cloudflare R2. Running at [hmtlmedia-one.vercel.app](https://hmtlmedia-one.vercel.app).
+- **[Then & There](https://github.com/ahsuunn/then-n-there)**: a photo inspector that reads EXIF, reconstructs the place, weather, elevation and sky behind a shot, and draws it on as a HUD you can move around.
+- **[Ninu](https://github.com/ahsuunn/Ninu)**: a Flutter app for a portable ambulance service, backed by Firebase and IoT telemetry.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-</div>
+## Stack
 
-<br>
-
-###
-
-
-<h2 align="left">Connect with me!</h2>
-
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/ahsan-malik-al-farisi-86a735254/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" /></a>
-  <a href="https://www.instagram.com/ahsuunn/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" /></a>
-  <a href="https://x.com/malikfarisii" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo" /></a>
-  <a href="mailto:themalique1910@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" /></a>
+<p>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-30363D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
+  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-30363D?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-30363D?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"></a>
+  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-30363D?style=flat-square&logo=dart&logoColor=white" alt="Dart"></a>
+  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-30363D?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"></a>
 </p>
-<div align="left">
-  <a href="https://open.spotify.com/user/jackaboa">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=jackaboa&count=3&width=600" alt="Spotify recently played"  />
-  </a>
-</div>
 
-###
+## On repeat
 
-
-
-###
+<a href="https://open.spotify.com/user/jackaboa"><img src="https://spotify-recently-played-readme.vercel.app/api?user=jackaboa&count=3&width=846" alt="Last played on Spotify" width="846"></a>
