@@ -2,7 +2,7 @@
 
 I'm Ahsan. I study informatics at Institut Teknologi Bandung and build web and mobile apps, mostly in Next.js, TypeScript and Flutter.
 
-<sub><a href="https://ahsunn.my.id">ahsunn.my.id</a> · <a href="https://www.linkedin.com/in/ahsan-malik-al-farisi-86a735254/">LinkedIn</a> · <a href="https://www.instagram.com/ahsuunn/">Instagram</a> · <a href="https://x.com/malikfarisii">X</a> · <a href="mailto:themalique1910@gmail.com">email</a></sub>
+<sub><a href="https://ahsuunn.my.id">ahsuunn.my.id</a> · <a href="https://www.linkedin.com/in/ahsan-malik-al-farisi-86a735254/">LinkedIn</a> · <a href="https://www.instagram.com/ahsuunn/">Instagram</a> · <a href="https://x.com/malikfarisii">X</a> · <a href="mailto:themalique1910@gmail.com">email</a></sub>
 
 ## Now
 
