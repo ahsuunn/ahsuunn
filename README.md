@@ -11,9 +11,9 @@ I'm Ahsan. I study informatics at Institut Teknologi Bandung and build web and m
 
 ## Selected work
 
-- **[TAPAK](https://github.com/ahsuunn/Tapak)**: a pipeline that scores street-vendor locations across Bandung from population data and OpenStreetMap features, and renders them as a suitability map. Built for GEMASTIK.
+- **[Syna](https://github.com/ahsuunn/Syna)**: an offline-first Android mesh messenger. Two phones pair by QR and exchange messages, files and location over Nearby Connections, with no server in between. Kotlin and Jetpack Compose; I built the app and UI layer.
+- **[ios-motion](https://github.com/ahsuunn/ios-motion)**: an Omarchy shell plugin that retunes Hyprland's workspace-switch and scratchpad animations from an iOS-style settings sheet. QML.
 - **[HMTL](https://github.com/ahsuunn/hmtl)**: the official site for Himpunan Mahasiswa Teknik Lingkungan, built with Next.js 15, Payload CMS, Neon Postgres and Cloudflare R2. Running at [hmtlmedia-one.vercel.app](https://hmtlmedia-one.vercel.app).
-- **[Then & There](https://github.com/ahsuunn/then-n-there)**: a photo inspector that reads EXIF, reconstructs the place, weather, elevation and sky behind a shot, and draws it on as a HUD you can move around.
 - **[Ninu](https://github.com/ahsuunn/Ninu)**: a Flutter app for a portable ambulance service, backed by Firebase and IoT telemetry.
 
 ## Stack
