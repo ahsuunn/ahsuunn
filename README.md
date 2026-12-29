@@ -11,9 +11,9 @@ I study informatics at Institut Teknologi Bandung and build web and mobile apps,
 
 ## Selected work
 
-<p><a href="https://github.com/ahsuunn/Syna"><img src="assets/syna.webp" width="846" alt="Syna: create your identity, nearby map, chat list"></a></p>
+<p align="center"><a href="https://github.com/ahsuunn/Syna"><img src="assets/syna.webp" width="640" alt="Syna: create your identity, nearby map, chat list"></a></p>
 
-**Syna**<br><sub>Offline-first Android mesh messenger · Kotlin, Jetpack Compose</sub>
+<p align="center"><strong>Syna</strong><br><sub>Offline-first Android mesh messenger · Kotlin, Jetpack Compose</sub></p>
 
 <p><a href="https://ahsuunn.my.id/?section=projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/pharmanova-dark.webp"><img src="assets/work/pharmanova-light.webp" width="400" alt="Pharmanova ITB, competition platform"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sahabatkarir.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/ski-dark.webp"><img src="assets/work/ski-light.webp" width="400" alt="Sahabat Karir Indonesia, training and certification CMS"></picture></a></p>
 
