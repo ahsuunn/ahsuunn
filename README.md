@@ -38,4 +38,4 @@ I study informatics at Institut Teknologi Bandung and build web and mobile apps,
 
 ## On repeat
 
-<p align="center"><a href="https://open.spotify.com/user/jackaboa"><img src="https://spotify-recently-played-readme.vercel.app/api?user=jackaboa&count=3&width=420" width="420" alt="Recently played on Spotify"></a></p>
+<p><a href="https://open.spotify.com/user/jackaboa"><img src="https://spotify-recently-played-readme.vercel.app/api?user=jackaboa&count=3&width=846" width="846" alt="Recently played on Spotify"></a></p>
