@@ -15,11 +15,11 @@ I study informatics at Institut Teknologi Bandung and build web and mobile apps,
 
 <p align="center"><strong>Syna</strong><br><sub>Offline-first Android mesh messenger · Kotlin, Jetpack Compose</sub></p>
 
-<sub>01</sub> [**Pharmanova ITB**](https://ahsuunn.my.id/?section=projects) — competition platform · Next.js, Hono, Drizzle<br>
-<sub>02</sub> [**Sahabat Karir Indonesia**](https://www.sahabatkarir.com/) — training and certification CMS · Next.js, Express, Prisma<br>
-<sub>03</sub> [**Tabarru**](https://ahsuunn.my.id/?section=projects) — zero-interest student loans · Next.js, Prisma, Xendit<br>
-<sub>04</sub> [**Nimonspedia**](https://ahsuunn.my.id/?section=projects) — campus marketplace · React, Express, Socket.IO<br>
-<sub>05</sub> [**Nimons360**](https://ahsuunn.my.id/?section=projects) — family locator and livestream · Kotlin, Jetpack Compose, LiveKit
+01 &nbsp; [**Pharmanova ITB**](https://ahsuunn.my.id/?section=projects) — competition platform · Next.js, Hono, Drizzle<br>
+02 &nbsp; [**Sahabat Karir Indonesia**](https://www.sahabatkarir.com/) — training and certification CMS · Next.js, Express, Prisma<br>
+03 &nbsp; [**Tabarru**](https://ahsuunn.my.id/?section=projects) — zero-interest student loans · Next.js, Prisma, Xendit<br>
+04 &nbsp; [**Nimonspedia**](https://ahsuunn.my.id/?section=projects) — campus marketplace · React, Express, Socket.IO<br>
+05 &nbsp; [**Nimons360**](https://ahsuunn.my.id/?section=projects) — family locator and livestream · Kotlin, Jetpack Compose, LiveKit
 
 ## Stack
 
