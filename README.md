@@ -15,11 +15,11 @@ I study informatics at Institut Teknologi Bandung and build web and mobile apps,
 
 <p align="center"><strong>Syna</strong><br><sub>Offline-first Android mesh messenger · Kotlin, Jetpack Compose</sub></p>
 
-<p><a href="https://ahsuunn.my.id/?section=projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/pharmanova-dark.webp"><img src="assets/work/pharmanova-light.webp" width="400" alt="Pharmanova ITB, competition platform"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sahabatkarir.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/ski-dark.webp"><img src="assets/work/ski-light.webp" width="400" alt="Sahabat Karir Indonesia, training and certification CMS"></picture></a></p>
-
-<p><a href="https://ahsuunn.my.id/?section=projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/tabarru-dark.webp"><img src="assets/work/tabarru-light.webp" width="400" alt="Tabarru, zero-interest student loans"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://ahsuunn.my.id/?section=projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/nimonspedia-dark.webp"><img src="assets/work/nimonspedia-light.webp" width="400" alt="Nimonspedia, campus marketplace"></picture></a></p>
-
-<sub>Also <a href="https://ahsuunn.my.id/?section=projects">Nimons360</a>, a family locator and livestream app in Kotlin and Compose.</sub>
+<sub>01</sub> [**Pharmanova ITB**](https://ahsuunn.my.id/?section=projects) — competition platform · Next.js, Hono, Drizzle<br>
+<sub>02</sub> [**Sahabat Karir Indonesia**](https://www.sahabatkarir.com/) — training and certification CMS · Next.js, Express, Prisma<br>
+<sub>03</sub> [**Tabarru**](https://ahsuunn.my.id/?section=projects) — zero-interest student loans · Next.js, Prisma, Xendit<br>
+<sub>04</sub> [**Nimonspedia**](https://ahsuunn.my.id/?section=projects) — campus marketplace · React, Express, Socket.IO<br>
+<sub>05</sub> [**Nimons360**](https://ahsuunn.my.id/?section=projects) — family locator and livestream · Kotlin, Jetpack Compose, LiveKit
 
 ## Stack
 
