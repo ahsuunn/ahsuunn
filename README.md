@@ -11,15 +11,12 @@ I study informatics at Institut Teknologi Bandung and build web and mobile apps,
 
 ## Selected work
 
-<p align="center"><a href="https://github.com/ahsuunn/Syna"><img src="assets/syna-demo.webp" width="640" alt="Syna demo: create your identity, pair by QR code, chat offline, coordinate a meetup"></a></p>
-
-<p align="center"><strong>Syna</strong><br><sub>Offline-first Android mesh messenger · Kotlin, Jetpack Compose</sub></p>
-
-01 &nbsp; [**Pharmanova ITB**](https://ahsuunn.my.id/?section=projects) — competition platform · Next.js, Hono, Drizzle<br>
-02 &nbsp; [**Sahabat Karir Indonesia**](https://www.sahabatkarir.com/) — training and certification CMS · Next.js, Express, Prisma<br>
-03 &nbsp; [**Tabarru**](https://ahsuunn.my.id/?section=projects) — zero-interest student loans · Next.js, Prisma, Xendit<br>
-04 &nbsp; [**Nimonspedia**](https://ahsuunn.my.id/?section=projects) — campus marketplace · React, Express, Socket.IO<br>
-05 &nbsp; [**Nimons360**](https://ahsuunn.my.id/?section=projects) — family locator and livestream · Kotlin, Jetpack Compose, LiveKit
+01 &nbsp; [**Syna**](https://github.com/ahsuunn/Syna) — offline-first Android mesh messenger · Kotlin, Jetpack Compose<br>
+02 &nbsp; [**Pharmanova ITB**](https://ahsuunn.my.id/?section=projects) — competition platform · Next.js, Hono, Drizzle<br>
+03 &nbsp; [**Sahabat Karir Indonesia**](https://www.sahabatkarir.com/) — training and certification CMS · Next.js, Express, Prisma<br>
+04 &nbsp; [**Tabarru**](https://ahsuunn.my.id/?section=projects) — zero-interest student loans · Next.js, Prisma, Xendit<br>
+05 &nbsp; [**Nimonspedia**](https://ahsuunn.my.id/?section=projects) — campus marketplace · React, Express, Socket.IO<br>
+06 &nbsp; [**Nimons360**](https://ahsuunn.my.id/?section=projects) — family locator and livestream · Kotlin, Jetpack Compose, LiveKit
 
 ## Stack
 
